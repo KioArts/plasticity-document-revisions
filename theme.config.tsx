@@ -63,7 +63,10 @@ const config: DocsThemeConfig = {
     defaultMenuCollapseLevel: 1,
     autoCollapse: true,
   },
-
+  navigation: {
+    prev: false,
+    next: false,
+  },
   docsRepositoryBase:
     "https://github.com/KioArts/plasticity-document-revisions",
 
